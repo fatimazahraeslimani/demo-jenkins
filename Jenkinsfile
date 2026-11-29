@@ -3,12 +3,13 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Compilation de l application...'
+                sh 'node -v'
+                echo 'Code recupere depuis Git'
             }
         }
         stage('Test') {
             steps {
-                echo 'Execution des tests...'
+                sh 'npm test'
             }
         }
     }
